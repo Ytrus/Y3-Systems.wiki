@@ -11,4 +11,4 @@ Questa pagina contiene la history delle versioni messe in produzione. Serve a ve
 **14/09/2015 00:00:** Messi in produzione i nuovi sistemi con RECOVERY e registrazione ordini su web server  
 **17/09/2015:** fermati HA Trend su tutto, esclusi EURUSD e GBPUSD  
 **18/09/2015:** Fermati sistemi HA su NZDUSD ed AUDUSD  
-**02/10/2015 01:30:** Sostituiti tutti i sistemi HA (GER30, EURUSD, GBPUSD) con nuova libreria che utilizza l'AMA al posto della GAU
+**02/10/2015 01:30:** Sostituiti tutti i sistemi HA (GER30, EURUSD, GBPUSD) con nuova libreria che utilizza l'AMA al posto della GAU, ed i valori: Lotti GER30 5, EURUSD e GBPUSD 0.1 - RecoveryStopper: 0.1 - rLoose: 100 - rWin: -50
