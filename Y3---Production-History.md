@@ -14,3 +14,4 @@ Questa pagina contiene la history delle versioni messe in produzione. Serve a ve
 **02/10/2015 01:30:** Sostituiti tutti i sistemi HA (GER30, EURUSD, GBPUSD) con nuova libreria che utilizza l'AMA al posto della GAU, ed i valori: Lotti GER30 5, EURUSD e GBPUSD 0.1 - RecoveryStopper: 0.1 - rLoose: 100 - rWin: -50  
 **07/10/2015:** Modificati orari di HA System EURUSD in 09:00-17:00 perchè prima delle 10 perde sempre  
 **14/10/2015:** messa ver. 0.3.2 con filtri orari e sulla distanza minima dallo SL. Tolti tutti gli HA Trend.
+**26/11/2015:** messa ver. 0.3.4 che aggiunge il protector (in uso a 87/80)
