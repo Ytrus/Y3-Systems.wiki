@@ -1,4 +1,4 @@
-# Saytre HA System technical documentation
+# Y3 HA System technical documentation
 Questa documentazione descrive le variabili ed il loro funzionamento.
 
 ### SIGNATURE
